@@ -9,5 +9,5 @@ $name = isset($_GET['name']) && $_GET['name'] !== ''
     : 'ผู้เยี่ยมชม';
 
 // แสดงผล
-echo "สวัสดี, $name!";
+echo "สวัสดี, $name!"; llllllllllll
 ?>
